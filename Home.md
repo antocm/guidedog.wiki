@@ -19,22 +19,22 @@ There is a [needs-packaging] bug in Ubuntu:
 
 https://bugs.launchpad.net/ubuntu/+source/guidedog/+bug/1407484
 
-Repository for the new guidedog source code in GitHub (1.2.0):
+Repository for the new guidedog source code in GitHub (version 1.2.0):
 
 https://github.com/antocm/guidedog
 
-The guidedog Debian/Ubuntu package in Launchpad (1.2.0):
+The guidedog Debian/Ubuntu package in Launchpad (version 1.2.0):
 
 https://launchpad.net/~digiplan-pt/+archive/ubuntu/guidedog
 
-The guidedog handbook (for version 1.0.0)
+The guidedog handbook (version 1.0.0)
 
 http://www.simonzone.com/software/guidedog/manual/
 
-Guidedog in debian (1.0.0)
+Guidedog in debian (version 1.0.0)
 
 https://packages.qa.debian.org/g/guidedog.html
 
-Guidedog in Ubuntu (1.0.0)
+Guidedog in Ubuntu (version 1.0.0)
 
 http://packages.ubuntu.com/lucid/net/guidedog
