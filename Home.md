@@ -40,3 +40,9 @@ https://packages.qa.debian.org/g/guidedog.html
 Guidedog in Ubuntu (version 1.0.0)
 
 http://packages.ubuntu.com/lucid/net/guidedog
+
+# Acknowledgements
+Simon Edwards <simon simonzone.com> - Author of guidedog
+Paul Cupis <paul cupis.co.uk> - Original packager of guidedog
+Antonio Cardoso Martins <digiplan.pt gmail.com> - Converted guidedog to Qt5 and created new package
+Gianfranco Costamagna <costamagnagianfranco yahoo.it> - Contributed for the creation of the new packaging
