@@ -1,6 +1,4 @@
-Welcome to the guidedog wiki!
-
-# Introduction
+# Welcome to the guidedog wiki!
 
 Guidedog is an advanced routing/network configuration utility for KDE 3 and 4 running on Linux 2.4 & 2.6 based machines. Using Guidedog you can easily activate packet routing/forwarding and also more advanced networking such as IP masquerade and Port Forwarding.
 
