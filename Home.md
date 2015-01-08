@@ -41,6 +41,8 @@ Guidedog in Ubuntu (version 1.0.0)
 
 http://packages.ubuntu.com/lucid/net/guidedog
 
+https://launchpad.net/ubuntu/+source/guidedog
+
 # Acknowledgements
 Simon Edwards <simon simonzone.com> - Author of guidedog
 
