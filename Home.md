@@ -19,30 +19,21 @@ There is a [needs-packaging](https://bugs.launchpad.net/ubuntu/+source/guidedog/
 
 Repository for the new guidedog source code in GitHub ([version 1.2.0](https://github.com/antocm/guidedog)):
 
-The guidedog Debian/Ubuntu package in Launchpad (version 1.2.0):
+The guidedog Debian/Ubuntu package in Launchpad ([version 1.2.0](https://launchpad.net/~digiplan-pt/+archive/ubuntu/guidedog)):
 
-https://launchpad.net/~digiplan-pt/+archive/ubuntu/guidedog
+The [guidedog handbook](http://www.simonzone.com/software/guidedog/manual/) (version 1.0.0)
 
-The guidedog handbook (version 1.0.0)
+[Guidedog for Debian](https://packages.qa.debian.org/g/guidedog.html) (version 1.0.0)
 
-http://www.simonzone.com/software/guidedog/manual/
+[Guidedog for Ubuntu lucid](http://packages.ubuntu.com/lucid/net/guidedog) (version 1.0.0)
 
-Guidedog in debian (version 1.0.0)
-
-https://packages.qa.debian.org/g/guidedog.html
-
-Guidedog in Ubuntu (version 1.0.0)
-
-http://packages.ubuntu.com/lucid/net/guidedog
-
-https://launchpad.net/ubuntu/+source/guidedog
+[Guidedog source package](https://launchpad.net/ubuntu/+source/guidedog) in Launchpad
 
 # Acknowledgements
 Simon Edwards \<simon simonzone.com\> - Author of guidedog
 
-Paul Cupis <paul cupis.co.uk> - Original packager of guidedog
+Paul Cupis \<paul cupis.co.uk\> - Original packager of guidedog
 
-Antonio Cardoso Martins <digiplan.pt gmail.com> - Converted guidedog to Qt5 and created new package
+Antonio Cardoso Martins \<digiplan.pt gmail.com\> - Converted guidedog to Qt5 and created new package
 
-Gianfranco Costamagna <costamagnagianfranco yahoo.it> - Contributed for the creation of the new packaging
-
+Gianfranco Costamagna \<costamagnagianfranco yahoo.it\> - Contributed for the creation of the new packaging
