@@ -13,17 +13,11 @@ This new guidedog (1.2.0) is a rewritting in pure Qt5, dropping the requirements
 
 # References
 
-There is a WNPP bug in Debian to "Debian Bug Tracking System":
+There is a WNPP bug in [Debian Bug Tracking System](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=774672).
 
-https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=774672
+There is a [needs-packaging](https://bugs.launchpad.net/ubuntu/+source/guidedog/+bug/1407484) bug submitted in Ubuntu.
 
-There is a [needs-packaging] bug in Ubuntu:
-
-https://bugs.launchpad.net/ubuntu/+source/guidedog/+bug/1407484
-
-Repository for the new guidedog source code in GitHub (version 1.2.0):
-
-https://github.com/antocm/guidedog
+Repository for the new guidedog source code in GitHub ([version 1.2.0](https://github.com/antocm/guidedog)):
 
 The guidedog Debian/Ubuntu package in Launchpad (version 1.2.0):
 
