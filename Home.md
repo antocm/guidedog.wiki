@@ -1,5 +1,9 @@
 # Welcome to the guidedog wiki!
 
+August 2017
+
+Version 1.3.0 is now released. We have removed the icon to run guidedog as root. It will now run as the current user and ask for credentials when needed to install the scripts in place. Now we use pkexec from the policykit-1 and not gksudo.
+
 January 2015
 
 Guidedog is an advanced routing/network configuration utility in Qt5 running on Linux based machines. Using Guidedog you can easily activate packet routing/forwarding and also more advanced networking such as IP masquerade and Port Forwarding.
